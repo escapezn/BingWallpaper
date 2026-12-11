@@ -91,7 +91,7 @@ if (Test-Path $Launcher) {
     @'
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor 3072
-(New-Object Net.WebClient).DownloadString('https://cdn.jsdelivr.net/gh/star2000/BingWallpaper@master/wallup.ps1') | iex
+(New-Object Net.WebClient).DownloadString('https://cdn.jsdelivr.net/gh/escapezn/BingWallpaper@master/wallup.ps1') | iex
 '@ | Set-Content -Path $Launcher -Encoding ASCII
 }
 

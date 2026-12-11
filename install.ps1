@@ -6,7 +6,7 @@ $Legacy = "$env:ALLUSERSPROFILE\BingWallpaper.vbs"
 $LauncherContent = @'
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor 3072
-(New-Object Net.WebClient).DownloadString('https://cdn.jsdelivr.net/gh/star2000/BingWallpaper@master/wallup.ps1') | iex
+(New-Object Net.WebClient).DownloadString('https://cdn.jsdelivr.net/gh/escapezn/BingWallpaper@master/wallup.ps1') | iex
 '@
 
 Set-Content -Path $Launcher -Value $LauncherContent -Encoding ASCII
@@ -23,7 +23,7 @@ if ($Host.Version.Major -ge 3) {
 else {
     $Xml = "$env:TMP\BingWallpaper.xml"
     [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor 3072;
-    (New-Object Net.WebClient).DownloadFile('https://cdn.jsdelivr.net/gh/star2000/BingWallpaper@master/BingWallpaper.xml', $Xml)
+    (New-Object Net.WebClient).DownloadFile('https://cdn.jsdelivr.net/gh/escapezn/BingWallpaper@master/BingWallpaper.xml', $Xml)
     schtasks /Create /XML $Xml /TN '\star2000\BingWallpaper' /F
     Remove-Item $Xml -Force
 }

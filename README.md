@@ -20,7 +20,7 @@ Windows 每日必应壁纸
 ### 安装
 
 ```ps1
-powershell [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor 3072; (New-Object Net.WebClient).DownloadString('https://cdn.jsdelivr.net/gh/star2000/BingWallpaper@master/install.ps1') | iex
+powershell [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor 3072; (New-Object Net.WebClient).DownloadString('https://cdn.jsdelivr.net/gh/escapezn/BingWallpaper@master/install.ps1') | iex
 ```
 
 > Windows 已弃用 VBScript，新版改用 PowerShell 启动。已安装的用户重新执行安装命令即可自动迁移，并清理旧的 `BingWallpaper.vbs`
@@ -28,7 +28,7 @@ powershell [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManage
 ### 卸载
 
 ```ps1
-powershell [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor 3072; (New-Object Net.WebClient).DownloadString('https://cdn.jsdelivr.net/gh/star2000/BingWallpaper@master/uninstall.ps1') | iex
+powershell [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor 3072; (New-Object Net.WebClient).DownloadString('https://cdn.jsdelivr.net/gh/escapezn/BingWallpaper@master/uninstall.ps1') | iex
 ```
 
 ## 设置
