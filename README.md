@@ -11,7 +11,7 @@ Windows 每日必应壁纸
 
 如果没开机或没联网, 则自动延迟
 
-最低支持 Win7、Win2008
+最低支持 Win7、Win2008（Windows 10 及以上默认同时更换锁屏图片）
 
 ## 使用
 
@@ -76,6 +76,18 @@ schtasks /Run /TN "\star2000\BingWallpaper"
 - 几天前
   - 环境变量名：`WallpaperDaysAgo`
   - 默认值：`0`（今天）
+  - 可选值：`0`, `1`, `2`, `3`, `4`, `5`, `6`, `7`
+- 更换锁屏图片（仅 Windows 10 及以上生效）
+  - 环境变量名：`WallpaperLockScreen`
+  - 默认值：`1`（开启）
+  - 可选值：`0`, `1`
+- 锁屏国际版
+  - 环境变量名：`WallpaperLockScreenEnSearch`
+  - 默认值：同 `WallpaperEnSearch`
+  - 可选值：`0`, `1`
+- 锁屏几天前
+  - 环境变量名：`WallpaperLockScreenDaysAgo`
+  - 默认值：同 `WallpaperDaysAgo`
   - 可选值：`0`, `1`, `2`, `3`, `4`, `5`, `6`, `7`
 
 ## [捐赠](https://blog.star2000.work/images/alipay.png)
